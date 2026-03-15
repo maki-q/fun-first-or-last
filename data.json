@@ -1,0 +1,1626 @@
+[
+  {
+    "name": "Fax Machine",
+    "year": 1843,
+    "fact": "Alexander Bain patented the first fax machine 33 years before the telephone was invented.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fax",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Samsung_SF-3100_Inkjet_Fax_Machine.jpg/500px-Samsung_SF-3100_Inkjet_Fax_Machine.jpg"
+  },
+  {
+    "name": "Telephone",
+    "year": 1876,
+    "fact": "Alexander Graham Bell's patent was filed just hours before a competing inventor's.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/500px-Telefon_BW_2012-02-18_13-44-32.JPG"
+  },
+  {
+    "name": "Television",
+    "year": 1927,
+    "fact": "Philo Farnsworth demonstrated the first electronic TV at age 21 in San Francisco.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Philo_Farnsworth",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Philo_T._Farnsworth_in_1936.jpg/500px-Philo_T._Farnsworth_in_1936.jpg"
+  },
+  {
+    "name": "World Wide Web",
+    "year": 1989,
+    "fact": "Tim Berners-Lee invented the web at CERN. His original proposal was labeled 'vague but exciting.'",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/World_Wide_Web",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chrome_on_Linux.png/500px-Chrome_on_Linux.png"
+  },
+  {
+    "name": "Electric Car",
+    "year": 1884,
+    "fact": "Electric cars existed over a century before Tesla. They outsold gasoline cars in 1900.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/History_of_the_electric_vehicle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/2018_Jaguar_I-Pace_EV400_AWD_Front.jpg/500px-2018_Jaguar_I-Pace_EV400_AWD_Front.jpg"
+  },
+  {
+    "name": "Contact Lenses",
+    "year": 1888,
+    "fact": "The first contact lenses were made of blown glass and covered the entire eye.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Contact_lens",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Contactlenzen_Confortissimo.JPG/500px-Contactlenzen_Confortissimo.JPG"
+  },
+  {
+    "name": "Microwave Oven",
+    "year": 1945,
+    "fact": "Percy Spencer discovered microwave cooking when a radar set melted a candy bar in his pocket.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Percy_Spencer",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Panasonic_NN-SD69LS_20220410.jpg/500px-Panasonic_NN-SD69LS_20220410.jpg"
+  },
+  {
+    "name": "Radio",
+    "year": 1895,
+    "fact": "Guglielmo Marconi sent the first radio signal across the Atlantic in 1901, just six years later.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Guglielmo_Marconi.jpg/500px-Guglielmo_Marconi.jpg"
+  },
+  {
+    "name": "Mechanical Computer",
+    "year": 1822,
+    "fact": "Charles Babbage's Difference Engine predates most things we consider 'old technology.'",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Difference_engine",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Babbage_Difference_Engine.jpg/500px-Babbage_Difference_Engine.jpg"
+  },
+  {
+    "name": "GPS",
+    "year": 1973,
+    "fact": "The US military launched the GPS project during the Vietnam War era. Reagan announced civilian access in 1983 after a Korean airliner was shot down.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/500px-GPS_Block_IIIA.jpg"
+  },
+  {
+    "name": "Bluetooth",
+    "year": 1994,
+    "fact": "Bluetooth is named after Harald 'Bluetooth' Gormsson, a 10th-century Danish king who united Denmark and Norway.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bluetooth",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Plantronics_Voyager_Legend.JPG/500px-Plantronics_Voyager_Legend.JPG"
+  },
+  {
+    "name": "USB Flash Drive",
+    "year": 2000,
+    "fact": "The first USB drive held just 8 MB, about two MP3 songs.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/USB_flash_drive",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg/500px-SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg"
+  },
+  {
+    "name": "3D Printing",
+    "year": 1984,
+    "fact": "Chuck Hull invented stereolithography in 1984. Most people think 3D printing is a 2010s thing.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stereolithography",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Schematic_representation_of_Stereolithography.png/500px-Schematic_representation_of_Stereolithography.png"
+  },
+  {
+    "name": "Submarine",
+    "year": 1620,
+    "fact": "Cornelis Drebbel built and tested the first navigable submarine in the Thames River for King James I.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cornelis_Drebbel",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Drebbel_Van_Sichem_ca_1631_groot.jpg/500px-Drebbel_Van_Sichem_ca_1631_groot.jpg"
+  },
+  {
+    "name": "Photocopier",
+    "year": 1938,
+    "fact": "Chester Carlson invented xerography in a makeshift lab in Astoria, Queens. Over 20 companies rejected it before Xerox.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chester_Carlson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Fuji_Xerox_Document_Centre_505_and_Taiwan_Xerox_Walk-In_120D_at_ROC_National_Central_Library_20101211.jpg/500px-Fuji_Xerox_Document_Centre_505_and_Taiwan_Xerox_Walk-In_120D_at_ROC_National_Central_Library_20101211.jpg"
+  },
+  {
+    "name": "Hearing Aid",
+    "year": 1898,
+    "fact": "Miller Reese Hutchison created the first electric hearing aid, called the Akouphone.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/History_of_hearing_aids",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Madame_de_Meuron.jpg/330px-Madame_de_Meuron.jpg"
+  },
+  {
+    "name": "Helicopter",
+    "year": 1939,
+    "fact": "Igor Sikorsky's VS-300 was the first practical helicopter, though Leonardo da Vinci sketched one around 1489.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vought-Sikorsky_VS-300",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Igor_Sikorsky_300.jpg/500px-Igor_Sikorsky_300.jpg"
+  },
+  {
+    "name": "Fire Extinguisher",
+    "year": 1723,
+    "fact": "Ambrose Godfrey patented the first fire extinguisher in 1723, over a century before modern fire departments existed.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fire_extinguisher",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Wheeled_fire_extinguisher.jpg/500px-Wheeled_fire_extinguisher.jpg"
+  },
+  {
+    "name": "Calculator",
+    "year": 1642,
+    "fact": "Blaise Pascal invented the Pascaline mechanical calculator in 1642 at age 18 to help his father with tax calculations.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pascaline",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pascaline-CnAM_823-1-IMG_1506-black.jpg/500px-Pascaline-CnAM_823-1-IMG_1506-black.jpg"
+  },
+  {
+    "name": "Vending Machine",
+    "year": 60,
+    "fact": "Hero of Alexandria described the first vending machine around 60 AD in Roman Egypt - it dispensed holy water when a coin was inserted.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Vending_machine",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CandiesVendingMachine1952.jpg/500px-CandiesVendingMachine1952.jpg"
+  },
+  {
+    "name": "Sunglasses",
+    "year": 1200,
+    "fact": "Chinese judges wore flat panes of smoky quartz in the 12th century to hide their facial expressions during court proceedings.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sunglasses",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Sunglasses_pic17.jpg/500px-Sunglasses_pic17.jpg"
+  },
+  {
+    "name": "Espresso Machine",
+    "year": 1884,
+    "fact": "Angelo Moriondo patented the first espresso machine in Turin in 1884, but he never mass-produced it - others later commercialized the concept.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Espresso_machine",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Rocket_silver_metal_espresso_machine_on_table.jpg/500px-Rocket_silver_metal_espresso_machine_on_table.jpg"
+  },
+  {
+    "name": "Escalator",
+    "year": 1891,
+    "fact": "Jesse Reno invented the first working escalator in 1891, the same year basketball was invented - it was essentially an inclined moving belt.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Escalator",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg/500px-Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg"
+  },
+  {
+    "name": "Zipper",
+    "year": 1893,
+    "fact": "Whitcomb Judson patented the 'clasp locker' (zipper) in 1893, but it was so unreliable that buttons dominated clothing for another 30 years.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Zipper",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Coil_plastic_and_metal_zippers.jpg/500px-Coil_plastic_and_metal_zippers.jpg"
+  },
+  {
+    "name": "Ballpoint Pen",
+    "year": 1888,
+    "fact": "John Loud patented the first ballpoint pen in 1888 to mark leather, but it was too coarse for writing - a practical version didn't arrive until 1943.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/03-BICcristal2008-03-26.jpg/500px-03-BICcristal2008-03-26.jpg"
+  },
+  {
+    "name": "Traffic Light",
+    "year": 1868,
+    "fact": "The first traffic light was installed outside the British Parliament in 1868 to manage horse-drawn carriages - it exploded a month later, injuring the policeman operating it.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Traffic_light",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Modern_British_LED_Traffic_Light.jpg/500px-Modern_British_LED_Traffic_Light.jpg"
+  },
+  {
+    "name": "Parachute",
+    "year": 1783,
+    "fact": "Louis-Sébastien Lenormand made the first recorded parachute jump in 1783, the same year as the first hot air balloon flight.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Parachute",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bangladesh_Air_Force_%28BAF%29_paratroopers_jump_from_a_U.S._Air_Force_C-130_Hercules_aircraft_over_Bangladesh_during_exercise_Cope_South_14_Nov._10%2C_2013_131110-F-SI013-240.jpg/500px-thumbnail.jpg"
+  },
+  {
+    "name": "Toothbrush",
+    "year": 1498,
+    "fact": "The first bristle toothbrush was invented in China in 1498 using pig hair attached to a bone handle - Europeans didn't adopt them for another 300 years.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Toothbrush",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Toothbrush_20050716_004.jpg/500px-Toothbrush_20050716_004.jpg"
+  },
+  {
+    "name": "Kodak Camera",
+    "year": 1888,
+    "fact": "The original Kodak came pre-loaded with enough film for 100 photos - you mailed the entire camera back to the factory for developing.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kodak",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Eastman_Kodak_Company_logo_%282016%29.svg/500px-Eastman_Kodak_Company_logo_%282016%29.svg.png"
+  },
+  {
+    "name": "Dynamite",
+    "year": 1867,
+    "fact": "Alfred Nobel invented dynamite to make nitroglycerin safer to handle, then used the fortune it generated to fund the Nobel Prizes.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dynamite",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Inserting_dynamite_into_hole.jpg/500px-Inserting_dynamite_into_hole.jpg"
+  },
+  {
+    "name": "Nylon",
+    "year": 1935,
+    "fact": "The first synthetic fabric ever made, nylon stockings caused near-riots when they went on sale in 1940, with 4 million pairs sold in just four days.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nylon",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Nylon_6_and_Nylon_6-6.svg/500px-Nylon_6_and_Nylon_6-6.svg.png"
+  },
+  {
+    "name": "Velcro",
+    "year": 1941,
+    "fact": "Inspired by burdock burrs sticking to a dog's fur after a walk in the Alps, it took George de Mestral over a decade to perfect the design.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Velcro",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Velcro_Hooks.jpg/500px-Velcro_Hooks.jpg"
+  },
+  {
+    "name": "Super Glue",
+    "year": 1942,
+    "fact": "Discovered entirely by accident while searching for clear plastic gun sights during WWII - the researchers initially rejected it because it stuck to everything.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Cyanoacrylate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/CyanoacrylatePolymer.svg/500px-CyanoacrylatePolymer.svg.png"
+  },
+  {
+    "name": "Teflon",
+    "year": 1938,
+    "fact": "Discovered by accident when a DuPont chemist found that a canister of frozen gas had polymerized into a waxy white solid that nothing would stick to.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Polytetrafluoroethylene",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Polytetrafluoroethylene.svg/500px-Polytetrafluoroethylene.svg.png"
+  },
+  {
+    "name": "Post-it Notes",
+    "year": 1977,
+    "fact": "Born from a 'failed' adhesive invented at 3M that wasn't sticky enough - it took 12 years from the adhesive's invention to the Post-it product launch.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Post-it_note",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Post-it-2020.svg/500px-Post-it-2020.svg.png"
+  },
+  {
+    "name": "First Computer Bug",
+    "year": 1947,
+    "fact": "The term got its famous origin when an actual moth was found trapped in a relay of the Harvard Mark II computer and taped into the logbook.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Harvard_Mark_II",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg/500px-Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg"
+  },
+  {
+    "name": "First Email",
+    "year": 1971,
+    "fact": "Ray Tomlinson chose the @ symbol to separate user names from computer names, a convention still used by billions of people today.",
+    "category": "Technology",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ray_Tomlinson.jpg/330px-Ray_Tomlinson.jpg"
+  },
+  {
+    "name": "Nintendo",
+    "year": 1889,
+    "fact": "Nintendo started as a playing card company in Kyoto, Japan, 80+ years before video games.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nintendo",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Headquarters_of_Nintendo_Co.%2C_Ltd.jpg/500px-Headquarters_of_Nintendo_Co.%2C_Ltd.jpg"
+  },
+  {
+    "name": "Coca-Cola",
+    "year": 1886,
+    "fact": "Coca-Cola was originally sold as a patent medicine for 5 cents a glass at a pharmacy.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Coca_Cola_Flasche_-_Original_Taste.jpg/500px-Coca_Cola_Flasche_-_Original_Taste.jpg"
+  },
+  {
+    "name": "Tiffany & Co.",
+    "year": 1837,
+    "fact": "Tiffany & Co. is older than Italy as a unified country by 24 years.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tiffany_%26_Co.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Tiffany_%26_Co._flagship_store_%2853872772975%29.jpg/500px-Tiffany_%26_Co._flagship_store_%2853872772975%29.jpg"
+  },
+  {
+    "name": "Samsung",
+    "year": 1938,
+    "fact": "Samsung started as a grocery trading store selling dried fish, noodles, and produce.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Samsung",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/500px-Samsung_headquarters.jpg"
+  },
+  {
+    "name": "LEGO",
+    "year": 1932,
+    "fact": "LEGO originally made wooden toys. The name comes from Danish 'leg godt' meaning 'play well.'",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Lego_Group",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/500px-LEGO_logo.svg.png"
+  },
+  {
+    "name": "Prada",
+    "year": 1913,
+    "fact": "Prada was founded as a leather goods shop in Milan, initially selling imported leather goods and accessories.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Prada",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Prada_milano.JPG/500px-Prada_milano.JPG"
+  },
+  {
+    "name": "BMW",
+    "year": 1916,
+    "fact": "BMW started as an aircraft engine manufacturer during World War I. Its logo comes from the Bavarian flag colors, not a spinning propeller as commonly believed.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/BMW",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Logo_BMW_Group_2021.svg/500px-Logo_BMW_Group_2021.svg.png"
+  },
+  {
+    "name": "IKEA",
+    "year": 1943,
+    "fact": "Ingvar Kamprad founded IKEA at age 17. The name is his initials plus his farm and village.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/IKEA",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/IKEA_Shopping_centre_Sweden.jpg/500px-IKEA_Shopping_centre_Sweden.jpg"
+  },
+  {
+    "name": "Rolex",
+    "year": 1905,
+    "fact": "Rolex was founded in London, not Switzerland. It moved to Geneva in 1920.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rolex",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_da_Rolex.png/500px-Logo_da_Rolex.png"
+  },
+  {
+    "name": "Lamborghini",
+    "year": 1963,
+    "fact": "Ferruccio Lamborghini started making sports cars after Enzo Ferrari dismissed his complaint about a clutch.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ferruccio_Lamborghini",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ferruccio_Lamborghini.jpg/500px-Ferruccio_Lamborghini.jpg"
+  },
+  {
+    "name": "Colgate",
+    "year": 1806,
+    "fact": "Colgate is older than most countries in the Americas. It originally sold soap and candles.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Colgate-Palmolive",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Colgate-Palmolive_Building_300_Park_Avenue.jpg/500px-Colgate-Palmolive_Building_300_Park_Avenue.jpg"
+  },
+  {
+    "name": "Brooks Brothers",
+    "year": 1818,
+    "fact": "Brooks Brothers has dressed numerous U.S. presidents, starting with Abraham Lincoln, making it a fixture in American political fashion.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Brooks_Brothers",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg/500px-Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg"
+  },
+  {
+    "name": "Louis Vuitton",
+    "year": 1854,
+    "fact": "Louis Vuitton started making flat-topped trunks that could be stacked, revolutionizing luggage.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Louis_Vuitton",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Boutique_Louis_Vuitton_au_101_avenue_des_Champs-Elys%C3%A9es_%C3%A0_Paris.JPG/500px-Boutique_Louis_Vuitton_au_101_avenue_des_Champs-Elys%C3%A9es_%C3%A0_Paris.JPG"
+  },
+  {
+    "name": "Zildjian Cymbals",
+    "year": 1623,
+    "fact": "Zildjian is one of the oldest companies on Earth, founded in Constantinople by an Armenian alchemist.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Avedis_Zildjian_Company",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Zildjian_Logo.svg/500px-Zildjian_Logo.svg.png"
+  },
+  {
+    "name": "Reuters",
+    "year": 1851,
+    "fact": "Before telegraph lines, Reuters used carrier pigeons to deliver news between cities.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Reuters",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Exterior_of_5_Canada_Square.jpg/330px-Exterior_of_5_Canada_Square.jpg"
+  },
+  {
+    "name": "Levi's Jeans",
+    "year": 1853,
+    "fact": "Levi Strauss opened his dry goods company in San Francisco in 1853 during the Gold Rush, 20 years before the first riveted jeans were patented.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Levi_Strauss_%26_Co.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Levi%27s_Storefront_%2848105830541%29.jpg/500px-Levi%27s_Storefront_%2848105830541%29.jpg"
+  },
+  {
+    "name": "The New York Times",
+    "year": 1851,
+    "fact": "Founded as the New-York Daily Times in 1851, it originally cost just one cent and was meant to be less sensational than its competitors.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_New_York_Times",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/500px-New_york_times_square-terabass.jpg"
+  },
+  {
+    "name": "Crayola Crayons",
+    "year": 1903,
+    "fact": "Crayola's first box of crayons in 1903 had just 8 colors and cost a nickel - the company has since produced over 200 different colors.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Crayola",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Crayones_cera.jpg/500px-Crayones_cera.jpg"
+  },
+  {
+    "name": "Harley-Davidson",
+    "year": 1903,
+    "fact": "Harley-Davidson was founded in 1903 in a tiny Milwaukee shed - the same year the Wright Brothers made their first flight.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Harley-Davidson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Harley_Davidson_logo.gif/250px-Harley_Davidson_logo.gif"
+  },
+  {
+    "name": "Wrigley Company",
+    "year": 1891,
+    "fact": "William Wrigley Jr. started by selling soap and baking powder - the gum was originally a free bonus gift that became more popular than the main products.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wrigley_Company",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Wrigley_GIC_20100629.jpg/500px-Wrigley_GIC_20100629.jpg"
+  },
+  {
+    "name": "General Electric",
+    "year": 1892,
+    "fact": "Formed by a merger involving Thomas Edison's company, GE was one of the original 12 companies listed on the Dow Jones Industrial Average in 1896.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/General_Electric",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/General_Electric_logo.svg/500px-General_Electric_logo.svg.png"
+  },
+  {
+    "name": "Ford Motor Company",
+    "year": 1903,
+    "fact": "Henry Ford's first two car companies both failed before Ford Motor Company succeeded on his third attempt.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg/500px-Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg"
+  },
+  {
+    "name": "Amazon",
+    "year": 1994,
+    "fact": "Jeff Bezos started Amazon in his garage as an online bookstore, choosing the name because it started with 'A' and evoked something vast.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Amazon_Tower_I_topped_out%2C_June_2015.jpg/500px-Amazon_Tower_I_topped_out%2C_June_2015.jpg"
+  },
+  {
+    "name": "Google",
+    "year": 1998,
+    "fact": "The name is a play on 'googol' (the number 1 followed by 100 zeros), reflecting the founders' mission to organize a seemingly infinite amount of information.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Google",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/500px-Googleplex_HQ_%28cropped%29.jpg"
+  },
+  {
+    "name": "Nokia",
+    "year": 1865,
+    "fact": "Nokia started as a paper mill in Finland over a century before making phones. It also manufactured rubber boots and tires before pivoting to electronics.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nokia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Midpoint_Nokia_Karaportti.jpg/500px-Midpoint_Nokia_Karaportti.jpg"
+  },
+  {
+    "name": "Beretta",
+    "year": 1526,
+    "fact": "Beretta is the oldest active firearms manufacturer in the world, supplying barrels to the Venetian fleet at the Battle of Lepanto in 1571. It's still family-owned after nearly 500 years.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Beretta",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Interpolitex_2013_%28536-8%29.jpg/500px-Interpolitex_2013_%28536-8%29.jpg"
+  },
+  {
+    "name": "Yamaha",
+    "year": 1887,
+    "fact": "Yamaha started by repairing a single broken organ, then became the world's largest musical instrument manufacturer before branching into motorcycles, boats, and even swimming pools.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_Corporation",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Yamaha_Corporation.jpg/500px-Yamaha_Corporation.jpg"
+  },
+  {
+    "name": "DuPont",
+    "year": 1802,
+    "fact": "DuPont was founded as a gunpowder mill by a French immigrant and went on to invent nylon, Teflon, Kevlar, and Lycra - reshaping everyday life with chemistry.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/DuPont",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Nylon_6_and_Nylon_6-6.svg/500px-Nylon_6_and_Nylon_6-6.svg.png"
+  },
+  {
+    "name": "Mitsui Group",
+    "year": 1673,
+    "fact": "Mitsui was founded as a kimono shop in Edo-period Japan and pioneered fixed pricing - revolutionary in an era when haggling was the norm. It's now a global conglomerate.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mitsui",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/MITSUI2.png/500px-MITSUI2.png"
+  },
+  {
+    "name": "UPS",
+    "year": 1907,
+    "fact": "UPS was founded by two teenagers with one bicycle and $100 in Seattle. It operated as a messenger service before pivoting to package delivery.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/United_Parcel_Service",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/United_Parcel_Service_logo_2014.svg/500px-United_Parcel_Service_logo_2014.svg.png"
+  },
+  {
+    "name": "IBM",
+    "year": 1911,
+    "fact": "IBM predates most of the technology it's famous for by decades. It made tabulating machines, meat slicers, and time clocks before pivoting to computers.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/IBM",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/IBM_CHQ_-_Oct_2014.jpg/500px-IBM_CHQ_-_Oct_2014.jpg"
+  },
+  {
+    "name": "Procter & Gamble",
+    "year": 1837,
+    "fact": "P&G was founded by a candle maker and a soap maker who married sisters. The company invented the concept of the 'soap opera' by sponsoring radio dramas.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Procter_%26_Gamble",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Procter_%26_Gamble_logo.svg/500px-Procter_%26_Gamble_logo.svg.png"
+  },
+  {
+    "name": "Berkshire Hathaway",
+    "year": 1839,
+    "fact": "Before Warren Buffett made it synonymous with investing, Berkshire Hathaway was a struggling New England textile company. Buffett himself called buying it one of his biggest mistakes.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/OmahaKiewitPlaza.jpg/500px-OmahaKiewitPlaza.jpg"
+  },
+  {
+    "name": "Shell Oil",
+    "year": 1907,
+    "fact": "Shell's parent company began in 1833 as an antique shop in London selling seashells - the shell logo is a direct nod to those origins.",
+    "category": "Companies",
+    "wikipedia": "https://en.wikipedia.org/wiki/Shell_plc",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Shell_Centre_%288709496019%29.jpg/500px-The_Shell_Centre_%288709496019%29.jpg"
+  },
+  {
+    "name": "Canned Food",
+    "year": 1810,
+    "fact": "Canned food was invented 48 years before the can opener. People used chisels and bayonets.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Canning",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/FMIB_34482_Making_Salmon_Cans.jpeg/500px-FMIB_34482_Making_Salmon_Cans.jpeg"
+  },
+  {
+    "name": "Can Opener",
+    "year": 1858,
+    "fact": "The can opener was invented nearly half a century after canned food. Better late than never.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Can_opener",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Kitchen-Modern-Can-Opener.jpg/500px-Kitchen-Modern-Can-Opener.jpg"
+  },
+  {
+    "name": "Chocolate Bar",
+    "year": 1847,
+    "fact": "J.S. Fry & Sons created the first modern chocolate bar by mixing cocoa butter with chocolate liquor.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fry%27s_Chocolate_and_Cocoa.jpg/500px-Fry%27s_Chocolate_and_Cocoa.jpg"
+  },
+  {
+    "name": "Ketchup",
+    "year": 1812,
+    "fact": "Early ketchup was made from mushrooms, walnuts, or fish. The first tomato ketchup recipe was published the same year, in 1812.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ketchup",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Ketchup_20160918_181342_%28cropped%29.jpg/500px-Ketchup_20160918_181342_%28cropped%29.jpg"
+  },
+  {
+    "name": "Chewing Gum",
+    "year": 1848,
+    "fact": "John B. Curtis made the first commercial chewing gum from spruce tree resin in Maine.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Chewing_gum",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chewing_gum_stick.jpg/500px-Chewing_gum_stick.jpg"
+  },
+  {
+    "name": "Sliced Bread",
+    "year": 1928,
+    "fact": "Bakers were skeptical pre-sliced bread would go stale too fast, but it was a hit from day one - by 1933, 80% of US bread was pre-sliced.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sliced_bread",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Fresh_made_bread_05.jpg/500px-Fresh_made_bread_05.jpg"
+  },
+  {
+    "name": "Instant Coffee",
+    "year": 1901,
+    "fact": "Japanese chemist Satori Kato invented instant coffee and debuted it at the Pan-American Exposition in Buffalo.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Instant_coffee",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Instant_coffee.jpg/500px-Instant_coffee.jpg"
+  },
+  {
+    "name": "Potato Chips",
+    "year": 1853,
+    "fact": "Legend says George Crum invented potato chips to spite a customer who complained his fries were too thick.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Potato_chip",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Downtown_Saratoga_Springs.jpg/500px-Downtown_Saratoga_Springs.jpg"
+  },
+  {
+    "name": "Bubble Tea",
+    "year": 1983,
+    "fact": "Bubble tea was invented in Taiwan. It went from a local drink to a global phenomenon in under 30 years.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bubble_tea",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bubble_Tea.png/330px-Bubble_Tea.png"
+  },
+  {
+    "name": "Champagne",
+    "year": 1697,
+    "fact": "Dom Perignon didn't actually invent champagne, but he did perfect the art of blending wines.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Mo%C3%ABt_%26_Chandon_Dom_Perignon_Sculpture_2.jpg/500px-Mo%C3%ABt_%26_Chandon_Dom_Perignon_Sculpture_2.jpg"
+  },
+  {
+    "name": "Tea Bag",
+    "year": 1908,
+    "fact": "Tea bags were an accident. Thomas Sullivan sent samples in silk pouches and customers dunked them directly.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tea_bag",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tea_bags.jpg/500px-Tea_bags.jpg"
+  },
+  {
+    "name": "Margarine",
+    "year": 1869,
+    "fact": "Margarine was invented by a French chemist in response to Napoleon III's challenge to find a butter substitute.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Margarine",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Margarine.jpg/500px-Margarine.jpg"
+  },
+  {
+    "name": "Oreo",
+    "year": 1912,
+    "fact": "Oreo cookies debuted in 1912 and were actually a knockoff of Hydrox cookies, which came first in 1908 but are now seen as the imitator.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oreo",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Oreo-Two-Cookies.png/500px-Oreo-Two-Cookies.png"
+  },
+  {
+    "name": "Ice Cream Cone",
+    "year": 1904,
+    "fact": "The ice cream cone was popularized at the 1904 St. Louis World's Fair when a waffle vendor rolled his waffles to help a neighboring ice cream seller who ran out of dishes.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ice_cream_cone",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Strawberry_ice_cream_cone_%285076899310%29.jpg/500px-Strawberry_ice_cream_cone_%285076899310%29.jpg"
+  },
+  {
+    "name": "Sushi",
+    "year": 710,
+    "fact": "Sushi originated as narezushi in Southeast Asia and reached Japan around 710 AD - the original version was fermented fish stored in rice for months, nothing like modern sushi.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/History_of_sushi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Hiroshige_Bowl_of_Sushi.jpg/500px-Hiroshige_Bowl_of_Sushi.jpg"
+  },
+  {
+    "name": "Peanut Butter",
+    "year": 1884,
+    "fact": "Despite popular belief, George Washington Carver did not invent peanut butter - the first patent was granted to Marcellus Gilmore Edson of Montreal.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peanut_butter",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg/500px-2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg"
+  },
+  {
+    "name": "Hot Dog Stand",
+    "year": 1871,
+    "fact": "German immigrant Charles Feltman opened the first hot dog stand on Coney Island, selling 3,684 sausages in a milk roll during his first year.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hot_dog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Hot_dog_with_mustard.png/500px-Hot_dog_with_mustard.png"
+  },
+  {
+    "name": "McDonald's",
+    "year": 1940,
+    "fact": "The original McDonald's was a barbecue restaurant in San Bernardino, California. Ray Kroc didn't enter the picture until 1954, and the corporation wasn't formed until 1955.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/McDonald%27s",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/500px-McDonald%27s_Golden_Arches.svg.png"
+  },
+  {
+    "name": "Dr Pepper",
+    "year": 1885,
+    "fact": "Dr Pepper is older than Coca-Cola by a year, making it the oldest major soft drink brand in the US. Its recipe involves a proprietary blend of 23 flavors.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dr_Pepper",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dr_Pepper_Dose_2024.jpg/500px-Dr_Pepper_Dose_2024.jpg"
+  },
+  {
+    "name": "Tabasco Sauce",
+    "year": 1868,
+    "fact": "Tabasco has been made on Avery Island, Louisiana by the McIlhenny family for over 150 years. The peppers are still aged in bourbon barrels for up to three years.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tabasco_Logo.svg/500px-Tabasco_Logo.svg.png"
+  },
+  {
+    "name": "Pepsi",
+    "year": 1893,
+    "fact": "Originally called 'Brad's Drink' after its creator Caleb Bradham, Pepsi was renamed in 1898 after the digestive enzyme pepsin, even though it never contained any.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pepsi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pepsi_2023.svg/500px-Pepsi_2023.svg.png"
+  },
+  {
+    "name": "Taco Bell",
+    "year": 1962,
+    "fact": "Glen Bell got the idea for Taco Bell after watching long lines at a Mexican restaurant across the street from his hot dog stand. He reverse-engineered their hard-shell taco.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Taco_Bell",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tacobellheadquartersirvine.jpg/500px-Tacobellheadquartersirvine.jpg"
+  },
+  {
+    "name": "KFC",
+    "year": 1930,
+    "fact": "Colonel Sanders didn't franchise KFC until he was 62, after his restaurant was bypassed by a new highway. He cooked chicken for customers at a gas station for years before that.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/KFC",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/KFC_Paraparaumu_154510.jpg/500px-KFC_Paraparaumu_154510.jpg"
+  },
+  {
+    "name": "Nutella",
+    "year": 1964,
+    "fact": "Nutella was born out of necessity - post-WWII Italy had a cocoa shortage, so Pietro Ferrero stretched his supply by mixing it with abundant local hazelnuts.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nutella",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg/500px-Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg"
+  },
+  {
+    "name": "Worcestershire Sauce",
+    "year": 1837,
+    "fact": "Lea & Perrins' first batch was so revolting they abandoned it in a cellar. When they rediscovered the barrels years later, the fermented sauce had become delicious.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Worcestershire_sauce",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Worcester_Sauce_001.jpg/500px-Worcester_Sauce_001.jpg"
+  },
+  {
+    "name": "Pizza Margherita",
+    "year": 1889,
+    "fact": "The Margherita pizza was allegedly created in Naples for Queen Margherita of Italy, with tomato, mozzarella, and basil representing the colors of the Italian flag.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Pizza_Margherita_stu_spivack.jpg/500px-Pizza_Margherita_stu_spivack.jpg"
+  },
+  {
+    "name": "Guinness Beer",
+    "year": 1759,
+    "fact": "Arthur Guinness signed a 9,000-year lease on the St. James's Gate Brewery in Dublin at 45 pounds per year - the lease doesn't expire until the year 10759.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Guinness",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Guinness.jpg/500px-Arthur_Guinness.jpg"
+  },
+  {
+    "name": "Jack Daniel's",
+    "year": 1866,
+    "fact": "Jack Daniel's is the oldest registered distillery in the United States, yet it's located in Moore County, Tennessee - which is ironically a dry county where you can't buy alcohol.",
+    "category": "Food & Drink",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jack_Daniel%27s",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Jack_Daniel_Distillery_Lynchburg_TN_001.JPG/500px-Jack_Daniel_Distillery_Lynchburg_TN_001.JPG"
+  },
+  {
+    "name": "Theory of Evolution",
+    "year": 1859,
+    "fact": "Darwin sat on his theory for 20 years before publishing, spurred by Alfred Russel Wallace's similar ideas.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Origin_of_Species_title_page.jpg/500px-Origin_of_Species_title_page.jpg"
+  },
+  {
+    "name": "X-Rays",
+    "year": 1895,
+    "fact": "Wilhelm Roentgen discovered X-rays by accident and won the first Nobel Prize in Physics for it.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/500px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg"
+  },
+  {
+    "name": "Penicillin",
+    "year": 1928,
+    "fact": "Alexander Fleming discovered penicillin because he left a petri dish uncovered before going on vacation.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg/500px-Synthetic_Production_of_Penicillin_TR1468.jpg"
+  },
+  {
+    "name": "DNA Structure",
+    "year": 1953,
+    "fact": "Watson and Crick built on Rosalind Franklin's X-ray crystallography work, which was shown to them without her knowledge.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/DNA-structure-and-bases.png"
+  },
+  {
+    "name": "Periodic Table",
+    "year": 1869,
+    "fact": "Mendeleev reportedly arranged his periodic table in a dream, leaving gaps for undiscovered elements.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Dmitri_Mendeleev.jpg/500px-Dmitri_Mendeleev.jpg"
+  },
+  {
+    "name": "Gravity (Newton)",
+    "year": 1687,
+    "fact": "Newton's Principia Mathematica was funded by Edmond Halley because the Royal Society spent its budget on a book about fish.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Newton%27s_Principia_title_page.png/500px-Newton%27s_Principia_title_page.png"
+  },
+  {
+    "name": "Germ Theory",
+    "year": 1861,
+    "fact": "Before Pasteur proved germs cause disease, doctors thought illness came from 'bad air' called miasma.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cholera_bacteria_SEM.jpg/500px-Cholera_bacteria_SEM.jpg"
+  },
+  {
+    "name": "Radioactivity",
+    "year": 1896,
+    "fact": "Henri Becquerel discovered radioactivity by accident when uranium fogged a photographic plate in a drawer.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Henri_Becquerel",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Paul_Nadar_-_Henri_Becquerel.jpg/500px-Paul_Nadar_-_Henri_Becquerel.jpg"
+  },
+  {
+    "name": "Big Bang Theory",
+    "year": 1927,
+    "fact": "Georges Lemaitre, a Belgian priest, proposed the expanding universe theory two years before Hubble's observations.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/GLemaitre30.jpg/500px-GLemaitre30.jpg"
+  },
+  {
+    "name": "Vaccination",
+    "year": 1796,
+    "fact": "Edward Jenner used cowpox material to create immunity to smallpox, a disease that killed 400,000 Europeans annually.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Edward_Jenner.jpg/500px-Edward_Jenner.jpg"
+  },
+  {
+    "name": "Stethoscope",
+    "year": 1816,
+    "fact": "René Laennec invented the stethoscope in 1816 because he felt uncomfortable placing his ear directly on a young woman's chest to listen to her heart.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stethoscope",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Stethoscope-2.png/500px-Stethoscope-2.png"
+  },
+  {
+    "name": "Aspirin",
+    "year": 1899,
+    "fact": "Bayer trademarked 'Aspirin' but lost the trademark in many countries because the name became so widely used it went generic.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/History_of_aspirin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Acetylsalicylic_acid.jpg/500px-Acetylsalicylic_acid.jpg"
+  },
+  {
+    "name": "Theory of Relativity",
+    "year": 1905,
+    "fact": "Einstein published special relativity while working as a patent clerk, producing four groundbreaking papers in his 'miracle year.'",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Theory_of_relativity",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/BBH_gravitational_lensing_of_gw150914.webm/480px--BBH_gravitational_lensing_of_gw150914.webm.jpg"
+  },
+  {
+    "name": "Insulin",
+    "year": 1921,
+    "fact": "The discoverers sold the insulin patent to the University of Toronto for $1 each, believing it was unethical to profit from a life-saving medicine.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Insulin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Insulin_struct.png/500px-Insulin_struct.png"
+  },
+  {
+    "name": "Continental Drift Theory",
+    "year": 1912,
+    "fact": "Alfred Wegener proposed that continents move in 1912 but was ridiculed by geologists for decades. He died on an expedition in Greenland in 1930, never seeing his theory vindicated.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Continental_drift",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alfred_Wegener_ca.1924-30.jpg/500px-Alfred_Wegener_ca.1924-30.jpg"
+  },
+  {
+    "name": "Electron Discovery",
+    "year": 1897,
+    "fact": "J.J. Thomson discovered the electron using cathode rays, proving that atoms are not indivisible - overturning 2,000 years of atomic theory in one experiment.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Electron",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Atomic-orbital-clouds_spd_m0.png/500px-Atomic-orbital-clouds_spd_m0.png"
+  },
+  {
+    "name": "Modern Anesthesia",
+    "year": 1846,
+    "fact": "The first public demonstration of ether anesthesia at Massachusetts General Hospital on 'Ether Day' transformed surgery from a horrific ordeal into a painless procedure.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ether_Day",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Preoxygenation_before_anesthetic_induction.jpg/500px-Preoxygenation_before_anesthetic_induction.jpg"
+  },
+  {
+    "name": "Oxygen Discovery",
+    "year": 1774,
+    "fact": "Joseph Priestley isolated oxygen in 1774 but called it 'dephlogisticated air.' Antoine Lavoisier later named it oxygen and correctly explained combustion.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oxygen",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Liquid_oxygen_in_a_beaker_4.jpg/500px-Liquid_oxygen_in_a_beaker_4.jpg"
+  },
+  {
+    "name": "Blood Types Discovery",
+    "year": 1901,
+    "fact": "Karl Landsteiner discovered the ABO blood group system in 1901, finally explaining why some blood transfusions killed patients while others saved them.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Blood_type",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ABO_blood_type.svg/500px-ABO_blood_type.svg.png"
+  },
+  {
+    "name": "Pasteurization",
+    "year": 1864,
+    "fact": "Louis Pasteur developed pasteurization to save the French wine industry from spoilage - applying it to milk came later and faced fierce opposition from dairy farmers.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Pasteurization",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Give_The_Bottle-Fed_Baby_a_Chance_For_It%27s_Life_poster.jpg/500px-Give_The_Bottle-Fed_Baby_a_Chance_For_It%27s_Life_poster.jpg"
+  },
+  {
+    "name": "Fahrenheit Thermometer",
+    "year": 1714,
+    "fact": "Daniel Fahrenheit invented the first reliable mercury thermometer in 1714. He set 0 degrees as the temperature of an ice-salt-water mixture and 96 as human body temperature.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thermometer",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mercury_Thermometer.jpg/500px-Mercury_Thermometer.jpg"
+  },
+  {
+    "name": "Microscope",
+    "year": 1590,
+    "fact": "Dutch spectacle makers Hans and Zacharias Janssen are credited with the first compound microscope around 1590, though the discovery may have been accidental while playing with lenses.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Microscope",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Ukrainian_microscope_%28cropped%29.jpg/500px-Ukrainian_microscope_%28cropped%29.jpg"
+  },
+  {
+    "name": "Halley's Comet Prediction",
+    "year": 1705,
+    "fact": "Edmond Halley predicted his comet would return in 1758 using Newton's laws. He died 16 years before it appeared on schedule, proving both his prediction and Newton's physics.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/500px-Lspn_comet_halley.jpg"
+  },
+  {
+    "name": "Heliocentrism",
+    "year": 1543,
+    "fact": "Copernicus published his heliocentric model on his deathbed in 1543, possibly never seeing the final printed book. The Catholic Church didn't ban it until 73 years later.",
+    "category": "Science",
+    "wikipedia": "https://en.wikipedia.org/wiki/Copernican_heliocentrism",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Copernican_heliocentrism_diagram-2.jpg/500px-Copernican_heliocentrism_diagram-2.jpg"
+  },
+  {
+    "name": "Oxford University",
+    "year": 1096,
+    "fact": "Oxford University is older than the Aztec Empire, which was founded around 1325.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/University_of_Oxford",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Arms_of_University_of_Oxford.svg/500px-Arms_of_University_of_Oxford.svg.png"
+  },
+  {
+    "name": "Aztec Empire",
+    "year": 1325,
+    "fact": "The Aztec Empire was founded over 200 years after Oxford University started teaching.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Aztec_Empire",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Aztec_Empire_ME_%28orthographic_projection%29.svg/500px-Aztec_Empire_ME_%28orthographic_projection%29.svg.png"
+  },
+  {
+    "name": "Italy (Unified)",
+    "year": 1861,
+    "fact": "Italy as a unified country is younger than the United States by 85 years.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Unification_of_Italy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Episodio_delle_cinque_giornate_%28Baldassare_Verazzi%29.jpg/500px-Episodio_delle_cinque_giornate_%28Baldassare_Verazzi%29.jpg"
+  },
+  {
+    "name": "Harvard University",
+    "year": 1636,
+    "fact": "Harvard was founded just 16 years after the Pilgrims landed at Plymouth Rock.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Harvard_University",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Harvard_University_coat_of_arms.svg/500px-Harvard_University_coat_of_arms.svg.png"
+  },
+  {
+    "name": "Bank of England",
+    "year": 1694,
+    "fact": "The Bank of England was created to fund a war against France. It's still going strong.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bank_of_England",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bank-of-England.jpg/500px-Bank-of-England.jpg"
+  },
+  {
+    "name": "Smithsonian Institution",
+    "year": 1846,
+    "fact": "The Smithsonian was founded with a bequest from James Smithson, who never visited America.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Smithsonian_Institution",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Smithsonian_Building_Sunlight.jpg/500px-Smithsonian_Building_Sunlight.jpg"
+  },
+  {
+    "name": "Switzerland",
+    "year": 1291,
+    "fact": "Switzerland's founding pact was signed in 1291, making it one of the oldest republics in the world.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Switzerland",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Flag_of_Switzerland_%28Pantone%29.svg/500px-Flag_of_Switzerland_%28Pantone%29.svg.png"
+  },
+  {
+    "name": "Library of Congress",
+    "year": 1800,
+    "fact": "The Library of Congress is the largest library on Earth with over 173 million items.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Library_of_Congress",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/LOC_Main_Reading_Room_Highsmith.jpg/500px-LOC_Main_Reading_Room_Highsmith.jpg"
+  },
+  {
+    "name": "Samurai Class Abolished",
+    "year": 1876,
+    "fact": "The samurai class was abolished the same year Alexander Graham Bell patented the telephone.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hait%C5%8D_Edict",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Samurai_on_horseback0.jpg/500px-Samurai_on_horseback0.jpg"
+  },
+  {
+    "name": "Last Guillotine Execution",
+    "year": 1977,
+    "fact": "France's last guillotine execution happened the same year Star Wars premiered in theaters.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hamida_Djandoubi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Guillotine_Luxembourg_01.jpg/500px-Guillotine_Luxembourg_01.jpg"
+  },
+  {
+    "name": "Ottoman Empire Fell",
+    "year": 1922,
+    "fact": "The Ottoman Empire, founded in 1299, lasted 623 years before being dissolved after World War I.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/500px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png"
+  },
+  {
+    "name": "Berlin Wall Fell",
+    "year": 1989,
+    "fact": "The Berlin Wall fell the same year the World Wide Web was invented and Game Boy was released.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg/500px-West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+  },
+  {
+    "name": "MIT",
+    "year": 1861,
+    "fact": "MIT was founded in 1861, the same year the Civil War began, and was modeled on European polytechnic universities rather than the liberal arts tradition.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/MIT_2023_red_logo.svg/500px-MIT_2023_red_logo.svg.png"
+  },
+  {
+    "name": "Oxford English Dictionary",
+    "year": 1884,
+    "fact": "The OED began publishing in 1884 but took 44 years to complete - it was originally expected to take 10 years.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Oxford_English_Dictionary",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/OED2_volumes.jpg/500px-OED2_volumes.jpg"
+  },
+  {
+    "name": "Red Cross",
+    "year": 1863,
+    "fact": "The International Committee of the Red Cross was founded in 1863 after Henry Dunant witnessed 40,000 casualties at the Battle of Solferino.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Emblem_of_the_ICRC.svg/500px-Emblem_of_the_ICRC.svg.png"
+  },
+  {
+    "name": "Nobel Prize",
+    "year": 1901,
+    "fact": "The Nobel Prize was first awarded in 1901, funded by Alfred Nobel's fortune from inventing dynamite - he wanted a better legacy than 'the merchant of death.'",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Nobel_Prize",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/ed/Nobel_Prize.png"
+  },
+  {
+    "name": "Boy Scouts",
+    "year": 1907,
+    "fact": "Robert Baden-Powell founded Scouting after his military manual 'Aids to Scouting' unexpectedly became popular with British youth.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Scouting",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/1996-Rover_Moot-Fahnengru%C3%9F.jpg/500px-1996-Rover_Moot-Fahnengru%C3%9F.jpg"
+  },
+  {
+    "name": "Wikipedia",
+    "year": 2001,
+    "fact": "Launched as a side project to support Nupedia (a traditional expert-written encyclopedia), Wikipedia quickly outgrew and replaced its parent project.",
+    "category": "Institutions",
+    "wikipedia": "https://en.wikipedia.org/wiki/Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/500px-Wikipedia-logo-v2.svg.png"
+  },
+  {
+    "name": "Comic Book",
+    "year": 1933,
+    "fact": "The first American comic book appeared in 1933, but the medium exploded in 1938 with Superman's debut in Action Comics #1.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/American_comic_book",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/N.Y._Children%27s_Colony_04108v_%28cropped_and_rotated%29.jpg/500px-N.Y._Children%27s_Colony_04108v_%28cropped_and_rotated%29.jpg"
+  },
+  {
+    "name": "Roller Coaster",
+    "year": 1884,
+    "fact": "The first modern roller coaster, the Switchback Railway at Coney Island, opened in 1884 and traveled just 6 mph - riders paid a nickel.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Roller_coaster",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Luna_Park_Melbourne_scenic_railway.jpg/500px-Luna_Park_Melbourne_scenic_railway.jpg"
+  },
+  {
+    "name": "Crossword Puzzle",
+    "year": 1913,
+    "fact": "Arthur Wynne published the first crossword puzzle in the New York World on December 21, 1913 - he called it a 'word-cross' puzzle.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Crossword",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/CrosswordUSA.svg/500px-CrosswordUSA.svg.png"
+  },
+  {
+    "name": "Monopoly",
+    "year": 1935,
+    "fact": "Monopoly was patented by Charles Darrow in 1935, but it was secretly based on 'The Landlord's Game' created by Elizabeth Magie in 1903.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Monopoly_board_on_white_bg.jpg/500px-Monopoly_board_on_white_bg.jpg"
+  },
+  {
+    "name": "Piano",
+    "year": 1700,
+    "fact": "Bartolomeo Cristofori invented the piano around 1700, but it wasn't widely appreciated until after his death - his employer reportedly didn't care for the instrument.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Piano",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Steinway_Vienna_002.JPG/500px-Steinway_Vienna_002.JPG"
+  },
+  {
+    "name": "Teddy Bear",
+    "year": 1902,
+    "fact": "Named after President Theodore Roosevelt, who refused to shoot a tied-up bear on a hunting trip - a political cartoon of the incident inspired the toy.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Teddy_bear",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg/500px-Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+  },
+  {
+    "name": "Play-Doh",
+    "year": 1956,
+    "fact": "Originally manufactured as a wallpaper cleaner in the 1930s, it was repurposed as a children's toy after a nursery school teacher saw its potential.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Play-Doh",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Play_doh_craftbrand_logo.svg/500px-Play_doh_craftbrand_logo.svg.png"
+  },
+  {
+    "name": "Rubik's Cube",
+    "year": 1974,
+    "fact": "Creator Erno Rubik himself took over a month to solve his own invention the first time, not realizing he had created the world's best-selling puzzle.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Rubiks_cube_solved.jpg/500px-Rubiks_cube_solved.jpg"
+  },
+  {
+    "name": "Barbie Doll",
+    "year": 1959,
+    "fact": "Barbie's full name is Barbara Millicent Roberts, and she was inspired by a German adult novelty doll called Bild Lilli.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Barbie",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Barbie_Logo.svg/500px-Barbie_Logo.svg.png"
+  },
+  {
+    "name": "Warner Bros.",
+    "year": 1923,
+    "fact": "Warner Bros. was founded by four Polish-Jewish immigrant brothers and nearly went bankrupt before releasing The Jazz Singer in 1927 - the first feature-length 'talkie' that killed the silent film era.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Warner_Bros.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Warner_Bros._Discovery_%28symbol%29.svg/500px-Warner_Bros._Discovery_%28symbol%29.svg.png"
+  },
+  {
+    "name": "Walt Disney Company",
+    "year": 1923,
+    "fact": "Walt Disney was fired from a newspaper job for 'lacking imagination' before founding his studio. His first major character wasn't Mickey Mouse - it was Oswald the Lucky Rabbit, which he lost in a contract dispute.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/The_Walt_Disney_company_logo.svg/500px-The_Walt_Disney_company_logo.svg.png"
+  },
+  {
+    "name": "BBC",
+    "year": 1922,
+    "fact": "The BBC was founded in 1922 and is the world's oldest national broadcaster. It's funded by a TV license fee rather than advertising, which is why it has no commercials.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/BBC",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/New_Broadcasting_House_%2814561681425%29.jpg/500px-New_Broadcasting_House_%2814561681425%29.jpg"
+  },
+  {
+    "name": "Academy Awards",
+    "year": 1929,
+    "fact": "The first Academy Awards ceremony in 1929 lasted just 15 minutes, with winners announced three months in advance. The statuette wasn't nicknamed 'Oscar' until the 1930s.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Academy_Awards",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dolby_Theatre_v2.jpg/500px-Dolby_Theatre_v2.jpg"
+  },
+  {
+    "name": "Carnegie Hall",
+    "year": 1891,
+    "fact": "Andrew Carnegie funded the construction of Carnegie Hall but almost never attended performances there. Tchaikovsky conducted on opening night in 1891.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carnegie_Hall",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Carnegie_Hall_-_Full_%2848155558466%29.jpg/500px-Carnegie_Hall_-_Full_%2848155558466%29.jpg"
+  },
+  {
+    "name": "MTV",
+    "year": 1981,
+    "fact": "MTV launched on August 1, 1981 with the eerily prophetic song 'Video Killed the Radio Star' by The Buggles. It played music videos 24/7 for years before switching to reality TV.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/MTV",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/500px-MTV_2021_%28brand_version%29.svg.png"
+  },
+  {
+    "name": "Disneyland",
+    "year": 1955,
+    "fact": "Disneyland's opening day was so chaotic it was nicknamed 'Black Sunday' - counterfeit tickets doubled attendance, asphalt was still wet, rides broke down, and the park ran out of food and water.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Disneyland",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Sleeping_Beauty_Castle_-_February_2024.png/500px-Sleeping_Beauty_Castle_-_February_2024.png"
+  },
+  {
+    "name": "Grand Ole Opry",
+    "year": 1925,
+    "fact": "The Grand Ole Opry is the longest-running radio broadcast in US history, airing continuously since 1925. It started as a one-hour radio barn dance on WSM.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Grand_Ole_Opry",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Grand_Ole_Opry_logo.svg/500px-Grand_Ole_Opry_logo.svg.png"
+  },
+  {
+    "name": "Dungeons & Dragons",
+    "year": 1974,
+    "fact": "D&D was published in a run of just 1,000 copies in 1974 and was blamed for everything from satanism to suicide in the 1980s. It's now a billion-dollar franchise.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/D%26D_Game_1.jpg/500px-D%26D_Game_1.jpg"
+  },
+  {
+    "name": "Hollywood Walk of Fame",
+    "year": 1960,
+    "fact": "The Hollywood Walk of Fame was established in 1960 with 1,558 stars. Celebrities must be nominated and then pay $75,000 for the privilege of having their star installed.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Walk_of_Fame%2C_Hollywood_%2820986072759%29.jpg/500px-Walk_of_Fame%2C_Hollywood_%2820986072759%29.jpg"
+  },
+  {
+    "name": "Saturday Night Live",
+    "year": 1975,
+    "fact": "SNL debuted on October 11, 1975 and has launched the careers of comedians from Eddie Murphy to Tina Fey. George Carlin was the first host, but he refused to appear in sketches.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Saturday_Night_Live",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/SNL_stage.jpg/500px-SNL_stage.jpg"
+  },
+  {
+    "name": "Phonograph",
+    "year": 1877,
+    "fact": "Thomas Edison invented the phonograph in 1877 and the first words ever recorded were 'Mary had a little lamb.' Edison initially thought it would mainly be used to record last wills and testaments.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Phonograph",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Turntable.svg/500px-Turntable.svg.png"
+  },
+  {
+    "name": "Netflix",
+    "year": 1997,
+    "fact": "Netflix started as a DVD-by-mail service in 1997, reportedly inspired by a $40 late fee from Blockbuster. It didn't launch streaming until 2007.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Netflix",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/La_Canada_Building.jpg/500px-La_Canada_Building.jpg"
+  },
+  {
+    "name": "Drive-In Movie Theater",
+    "year": 1933,
+    "fact": "The first drive-in theater opened in Camden, New Jersey in 1933, charging 25 cents per car. At their peak in the late 1950s, there were over 4,000 drive-ins across the US.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Drive-in_theater",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Autokino.jpg/330px-Autokino.jpg"
+  },
+  {
+    "name": "Las Vegas Strip",
+    "year": 1941,
+    "fact": "The Las Vegas Strip got its first casino-hotel, El Rancho Vegas, in 1941. The city was incorporated just 36 years earlier and had a population of about 8,000.",
+    "category": "Entertainment",
+    "wikipedia": "https://en.wikipedia.org/wiki/Las_Vegas_Strip",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Las_Vegas_Strip_09_2017_4897.jpg/500px-Las_Vegas_Strip_09_2017_4897.jpg"
+  },
+  {
+    "name": "Basketball",
+    "year": 1891,
+    "fact": "James Naismith invented basketball in 1891 using a soccer ball and two peach baskets - someone had to climb a ladder to retrieve the ball after each score.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Basketball",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Steph_Curry_%2851915116957%29.jpg/500px-Steph_Curry_%2851915116957%29.jpg"
+  },
+  {
+    "name": "FIFA",
+    "year": 1904,
+    "fact": "FIFA was founded in Paris in 1904 with just seven member nations - England initially refused to join, considering itself above international governance.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/FIFA",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/FIFA_logo_without_slogan.svg/500px-FIFA_logo_without_slogan.svg.png"
+  },
+  {
+    "name": "Modern Olympic Games",
+    "year": 1896,
+    "fact": "The first modern Olympics in Athens had just 241 athletes from 14 nations competing in 43 events - winners received silver medals, not gold.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Commemorative_album_of_1896_Olympic_Games_-_cover_by_E._Gilli%C3%A9ron.jpg/500px-Commemorative_album_of_1896_Olympic_Games_-_cover_by_E._Gilli%C3%A9ron.jpg"
+  },
+  {
+    "name": "Stanley Cup",
+    "year": 1893,
+    "fact": "The Stanley Cup is the oldest professional sports trophy in North America, originally costing just 10 guineas (about $50 at the time).",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Cup",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Stanley_Cup%2C_2015.jpg/500px-Stanley_Cup%2C_2015.jpg"
+  },
+  {
+    "name": "Tour de France",
+    "year": 1903,
+    "fact": "The first Tour de France was created to boost newspaper sales, with stages so long that riders often cycled through the night.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tour_de_France_logo_%28black_background%29.svg/500px-Tour_de_France_logo_%28black_background%29.svg.png"
+  },
+  {
+    "name": "World Series",
+    "year": 1903,
+    "fact": "The first World Series was a best-of-nine format between Boston and Pittsburgh, with the underdog Boston Americans winning 5 games to 3.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/World_Series",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/World_Series_Trophy_%2848262268286%29.jpg/500px-World_Series_Trophy_%2848262268286%29.jpg"
+  },
+  {
+    "name": "NFL",
+    "year": 1920,
+    "fact": "The NFL was founded in a car dealership in Canton, Ohio with a membership fee of $100 per team. It was originally called the American Professional Football Association.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Football_League",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Super_Bowl_rings_on_display.jpg/500px-Super_Bowl_rings_on_display.jpg"
+  },
+  {
+    "name": "NBA",
+    "year": 1946,
+    "fact": "The NBA was founded in 1946 as the Basketball Association of America, primarily by hockey arena owners looking to fill their venues on off-nights.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Steph_Curry_%2851915116957%29.jpg/500px-Steph_Curry_%2851915116957%29.jpg"
+  },
+  {
+    "name": "NHL",
+    "year": 1917,
+    "fact": "The NHL was founded in 1917 in Montreal with just four teams, partly because the other owners wanted to exclude Eddie Livingstone, owner of the Toronto Blueshirts.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/National_Hockey_League",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Stanley_Cup%2C_2015.jpg/500px-Stanley_Cup%2C_2015.jpg"
+  },
+  {
+    "name": "Wimbledon",
+    "year": 1877,
+    "fact": "Wimbledon is the oldest tennis tournament in the world. The first championship in 1877 drew only 22 players and about 200 spectators. It's the only Grand Slam still played on grass.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/London_Centre_Court_Wimbledon_%2853284151591%29.jpg/500px-London_Centre_Court_Wimbledon_%2853284151591%29.jpg"
+  },
+  {
+    "name": "Kentucky Derby",
+    "year": 1875,
+    "fact": "The Kentucky Derby has been run every year since 1875, making it the longest continuously held sporting event in the US. It's called 'the most exciting two minutes in sports.'",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Kentucky_Derby",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kentucky_Derby_race%2C_Louisville%2C_Kentucky.jpg/330px-Kentucky_Derby_race%2C_Louisville%2C_Kentucky.jpg"
+  },
+  {
+    "name": "Indianapolis 500",
+    "year": 1911,
+    "fact": "The first Indy 500 was won at an average speed of 74.6 mph. The track was originally paved with 3.2 million bricks, earning it the nickname 'The Brickyard.'",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Indianapolis_500",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Indianapolis_500_textlogo.svg/500px-Indianapolis_500_textlogo.svg.png"
+  },
+  {
+    "name": "Winter Olympics",
+    "year": 1924,
+    "fact": "The first Winter Olympics were held in Chamonix, France in 1924 with just 16 nations and 258 athletes. Figure skating and ice hockey had previously been part of the Summer Olympics.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Winter_Olympic_Games",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Milan_Cortina_2026_Cauldron_and_Arco_della_Pace_01.jpg/500px-Milan_Cortina_2026_Cauldron_and_Arco_della_Pace_01.jpg"
+  },
+  {
+    "name": "FIFA World Cup",
+    "year": 1930,
+    "fact": "The first World Cup was held in Uruguay in 1930 with only 13 teams. Several European nations refused to attend because the boat trip took two weeks.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/ARG_Line-up_-_ARG_vs_MEX_for_2022_FIFA_WC.jpg/500px-ARG_Line-up_-_ARG_vs_MEX_for_2022_FIFA_WC.jpg"
+  },
+  {
+    "name": "Boston Marathon",
+    "year": 1897,
+    "fact": "The Boston Marathon has been held every year since 1897, making it the world's oldest annual marathon. Only 15 men ran in the first race.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Boston_Marathon",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/USA-Boston-Copley_Square0.JPG/500px-USA-Boston-Copley_Square0.JPG"
+  },
+  {
+    "name": "Premier League",
+    "year": 1992,
+    "fact": "The Premier League only started in 1992 when England's top clubs broke away from the Football League to negotiate their own TV deals. Before that, English football had a single league structure since 1888.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Premier_League",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/English_football_pyramid_08_2024.png/500px-English_football_pyramid_08_2024.png"
+  },
+  {
+    "name": "The Ashes",
+    "year": 1882,
+    "fact": "The Ashes cricket rivalry between England and Australia began in 1882 when a satirical obituary declared English cricket 'dead' after losing to Australia at home for the first time.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Ashes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ashes_Urn.jpg/500px-Ashes_Urn.jpg"
+  },
+  {
+    "name": "Rugby World Cup",
+    "year": 1987,
+    "fact": "The Rugby World Cup wasn't held until 1987, despite rugby being played internationally since the 1870s. New Zealand co-hosted and won the first tournament.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rugby_World_Cup",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Rugby_World_Cup_190920d6.jpg/500px-Rugby_World_Cup_190920d6.jpg"
+  },
+  {
+    "name": "Super Bowl",
+    "year": 1967,
+    "fact": "The first Super Bowl in 1967 wasn't even a sellout - over 30,000 seats in the LA Coliseum were empty. The name 'Super Bowl' was inspired by the Super Ball toy.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Super_Bowl",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Super_Bowl_rings_on_display.jpg/500px-Super_Bowl_rings_on_display.jpg"
+  },
+  {
+    "name": "UFC",
+    "year": 1993,
+    "fact": "The first UFC event in 1993 had no weight classes, no rounds, no time limits, and almost no rules. It was created to settle the debate over which martial art was most effective.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ultimate_Fighting_Championship",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/500px-UFC_Logo.svg.png"
+  },
+  {
+    "name": "Masters Tournament",
+    "year": 1934,
+    "fact": "Augusta National Golf Club, home of the Masters, was built on a former plant nursery, which is why every hole is named after a tree or shrub. The green jacket tradition didn't start until 1949.",
+    "category": "Sports",
+    "wikipedia": "https://en.wikipedia.org/wiki/Masters_Tournament",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/AugustaNationalMastersLogoFlowers.jpg/500px-AugustaNationalMastersLogoFlowers.jpg"
+  },
+  {
+    "name": "Panama Canal",
+    "year": 1914,
+    "fact": "The French attempted to build the canal first but failed after 20,000 workers died, mostly from malaria and yellow fever.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Panama_Canal_Map_EN.svg/500px-Panama_Canal_Map_EN.svg.png"
+  },
+  {
+    "name": "Magna Carta",
+    "year": 1215,
+    "fact": "The Magna Carta was annulled by Pope Innocent III just weeks after King John signed it, calling it 'illegal and unjust.' It was reissued multiple times before sticking.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/500px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+  },
+  {
+    "name": "Peace of Westphalia",
+    "year": 1648,
+    "fact": "The Peace of Westphalia ended the Thirty Years' War and established the concept of national sovereignty - the idea that each nation controls its own territory without outside interference.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/M%C3%BCnster%2C_Historisches_Rathaus_--_2014_--_6855.jpg/500px-M%C3%BCnster%2C_Historisches_Rathaus_--_2014_--_6855.jpg"
+  },
+  {
+    "name": "Spanish Inquisition",
+    "year": 1478,
+    "fact": "The Spanish Inquisition lasted 356 years until 1834. Despite its fearsome reputation, modern historians estimate it executed about 3,000-5,000 people over its entire existence - far fewer than commonly believed.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Inquisici%C3%B3n_espa%C3%B1ola.svg/500px-Inquisici%C3%B3n_espa%C3%B1ola.svg.png"
+  },
+  {
+    "name": "Rosetta Stone Discovery",
+    "year": 1799,
+    "fact": "The Rosetta Stone was found by a French soldier in Egypt in 1799 but ended up in the British Museum after Napoleon's defeat. It took another 23 years before anyone could read the hieroglyphics on it.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/500px-Rosetta_Stone.JPG"
+  },
+  {
+    "name": "Salem Witch Trials",
+    "year": 1692,
+    "fact": "Over 200 people were accused during the Salem witch trials, but only 19 were executed by hanging. One man, Giles Corey, was pressed to death with stones for refusing to enter a plea.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Salem_witch_trials",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Salem_witch2.jpg/500px-Salem_witch2.jpg"
+  },
+  {
+    "name": "Louisiana Purchase",
+    "year": 1803,
+    "fact": "The US bought 828,000 square miles from France for $15 million - roughly 4 cents per acre. Napoleon sold it because he needed cash for his European wars and had given up on a North American empire.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Louisiana_Purchase.png/500px-Louisiana_Purchase.png"
+  },
+  {
+    "name": "Battle of Hastings",
+    "year": 1066,
+    "fact": "The Battle of Hastings in 1066 fundamentally changed the English language. The Norman conquest introduced thousands of French words into English, which is why we have both 'pig' (Germanic) and 'pork' (French).",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg/500px-Bayeux_Tapestry_scene57_Harold_death.jpg"
+  },
+  {
+    "name": "Gutenberg Bible",
+    "year": 1455,
+    "fact": "The Gutenberg Bible was printed around 1455, marking the birth of mass communication. Only 49 copies survive today, and a single leaf can sell for over $100,000.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Gutenberg_Bible",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg/500px-Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg"
+  },
+  {
+    "name": "Treaty of Versailles",
+    "year": 1919,
+    "fact": "The Treaty of Versailles was signed in the same Hall of Mirrors where the German Empire had been proclaimed 48 years earlier - a deliberate humiliation that helped fuel the rise of Nazism.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Treaty_of_Versailles%2C_English_version.jpg/500px-Treaty_of_Versailles%2C_English_version.jpg"
+  },
+  {
+    "name": "Moon Landing",
+    "year": 1969,
+    "fact": "The Apollo 11 computer had less processing power than a modern calculator. Neil Armstrong had to manually land the lunar module when the computer guidance overshot the planned site by 4 miles.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Apollo_11",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg/500px-A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg"
+  },
+  {
+    "name": "US Constitution",
+    "year": 1787,
+    "fact": "The US Constitution was written in just 116 days by 55 delegates in Philadelphia. Benjamin Franklin, at 81, was so frail he had to be carried to the convention in a sedan chair.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/United_States_Constitution",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Constitution_of_the_United_States%2C_page_1.jpg/500px-Constitution_of_the_United_States%2C_page_1.jpg"
+  },
+  {
+    "name": "French Revolution",
+    "year": 1789,
+    "fact": "The storming of the Bastille on July 14, 1789 - the symbolic start of the French Revolution - freed only seven prisoners. The event's importance was symbolic, not practical.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/French_Revolution",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/500px-Anonymous_-_Prise_de_la_Bastille.jpg"
+  },
+  {
+    "name": "Emancipation Proclamation",
+    "year": 1863,
+    "fact": "The Emancipation Proclamation only freed enslaved people in Confederate states - it deliberately excluded border states loyal to the Union. It was as much a military strategy as a moral one.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Hand_colored_Emancipation_The_Past_and_the_Future_by_Thomas_Nast.jpg/500px-Hand_colored_Emancipation_The_Past_and_the_Future_by_Thomas_Nast.jpg"
+  },
+  {
+    "name": "Boston Tea Party",
+    "year": 1773,
+    "fact": "The colonists destroyed 342 chests of tea worth about $1.7 million in today's money. They were careful not to damage anything else on the ships and even replaced a broken padlock.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Boston_Tea_Party",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boston_Tea_Party_w.jpg/500px-Boston_Tea_Party_w.jpg"
+  },
+  {
+    "name": "Declaration of Independence",
+    "year": 1776,
+    "fact": "The Declaration of Independence was approved on July 2, 1776, not July 4th. John Adams predicted Americans would celebrate July 2 as their independence day - he was off by two days.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/United_States_Declaration_of_Independence.jpg/500px-United_States_Declaration_of_Independence.jpg"
+  },
+  {
+    "name": "Printing Press",
+    "year": 1440,
+    "fact": "Gutenberg's movable-type printing press around 1440 is often called the most important invention of the millennium. It cut the cost of books by 80% and literacy rates exploded across Europe.",
+    "category": "Historical Events",
+    "wikipedia": "https://en.wikipedia.org/wiki/Printing_press",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/PrintMus_038.jpg/500px-PrintMus_038.jpg"
+  }
+]
