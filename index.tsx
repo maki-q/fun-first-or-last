@@ -478,7 +478,10 @@ const cssAnimations = `
 const styles: Record<string, React.CSSProperties> = {
   container: {
     position: "fixed",
-    inset: 0,
+    top: 64,
+    left: 0,
+    right: 0,
+    bottom: 0,
     background: "#1a1a2e",
     color: "#fff",
     fontFamily: "system-ui, -apple-system, sans-serif",
